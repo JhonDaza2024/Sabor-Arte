@@ -1,0 +1,364 @@
+/* ================= RESET ================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body{
+    background-color: #F3E8DF;
+    font-family: 'Poppins', sans-serif;
+    color: #5B3935;
+}
+
+/* ================= HEADER ================= */
+.header{
+    width: 100%;
+    height: 108px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #532E2C;
+}
+
+/* Contenedor del logo */
+.logo-container{
+    width: 31%;
+    height: 100%;
+    background-color: #F5EFEA;
+
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+}
+
+/* Logo */
+.logo-img{
+    width: 240px;
+    object-fit: contain;
+}
+
+/* Navegación */
+.nav{
+    width: 69%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Lista */
+.nav-list{
+    display: flex;
+    align-items: center;
+    gap: 75px;
+    list-style: none;
+}
+
+/* Links */
+.nav-list a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.nav-list a:hover{
+    color: #D6B06B;
+}
+
+/* ================= SECCIÓN PEDIR ================= */
+#pedir{
+    width: 100%;
+    padding: 40px;
+}
+
+/* ================= INTRO ================= */
+.intro-section{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    margin-bottom: 24px;
+}
+
+/* Imagen */
+.intro-section img{
+    width: 500px;
+    border-radius: 14px;
+}
+
+/* Texto */
+.intro-texto{
+    max-width: 720px;
+}
+
+/* Párrafos */
+.intro-texto p{
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    line-height: 1.5;
+
+    color: #3F241F;
+
+    margin-bottom: 14px;
+}
+
+/* ================= PRODUCTOS ================= */
+.productos-lista{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    margin-bottom: 24px;
+}
+
+/* Tarjetas */
+.producto{
+    background-color: #F8F8F8;
+
+    border-radius: 15px;
+
+    padding: 15px;
+
+    text-align: center;
+}
+
+/* Precio */
+.producto h3{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+
+    color: #D1A45F;
+
+    margin-bottom: 10px;
+}
+
+/* Imagen */
+.producto img{
+    width: 100%;
+    max-width: 180px;
+    height: 180px;
+
+    object-fit: contain;
+
+    margin-bottom: 12px;
+}
+
+/* ================= CONTADOR ================= */
+.quantity-control{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Botones */
+.quantity-control button{
+    width: 24px;
+    height: 24px;
+
+    border-radius: 50%;
+    border: none;
+
+    background-color: #E6A2AE;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+/* Input */
+.quantity-control input{
+    width: 110px;
+    height: 20px;
+
+    border: 1px solid #9E9E9E;
+
+    text-align: center;
+
+    background-color: white;
+}
+
+/* ================= FORMULARIO ================= */
+.pedido-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+/* Cajas */
+.formulario-pedido,
+.total-pedido{
+    background-color: #F8F1EB;
+
+    border-radius: 12px;
+
+    padding: 22px;
+}
+
+/* Formulario */
+.formulario-pedido{
+    width: 48%;
+}
+
+/* Total */
+.total-pedido{
+    width: 48%;
+}
+
+/* Títulos */
+.formulario-pedido h3,
+.total-pedido h3{
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+
+    color: #4B2C28;
+
+    margin-bottom: 18px;
+}
+
+/* Campos */
+.campo{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 14px;
+}
+
+/* Labels */
+.campo label{
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+
+    color: #4B2C28;
+}
+
+/* Inputs */
+.campo input{
+    height: 24px;
+
+    border: 1px solid #9E9E9E;
+
+    padding: 4px 8px;
+
+    background-color: white;
+}
+
+/* Botón pedir */
+.total-pedido button{
+    width: 110px;
+    height: 34px;
+
+    border: none;
+    border-radius: 20px;
+
+    background-color: #C9A15E;
+    color: white;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+/* Hover */
+.total-pedido button:hover{
+    background-color: #B88D4D;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    width: 100%;
+    height: 52px;
+
+    background-color: #532E2C;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 1024px){
+
+    .productos-lista{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pedido-container{
+        flex-direction: column;
+    }
+
+    .formulario-pedido,
+    .total-pedido{
+        width: 100%;
+    }
+}
+
+@media(max-width: 768px){
+
+    .header{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .logo-container{
+        width: 100%;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .nav{
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .nav-list{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .intro-section{
+        flex-direction: column;
+    }
+
+    .intro-section img{
+        width: 100%;
+    }
+
+    .productos-lista{
+        grid-template-columns: 1fr;
+    }
+
+    .campo{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .campo input{
+        width: 100%;
+    }
+
+    .footer{
+        text-align: center;
+        padding: 0 15px;
+        font-size: 13px;
+    }
+}

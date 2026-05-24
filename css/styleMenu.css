@@ -1,0 +1,223 @@
+/* ================= RESET ================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body{
+    background-color: #F3E8DF;
+    font-family: 'Poppins', sans-serif;
+    color: #5B3935;
+}
+
+/* ================= HEADER ================= */
+.header{
+    width: 100%;
+    height: 108px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #532E2C;
+}
+
+/* Contenedor del logo */
+.logo-container{
+    width: 31%;
+    height: 100%;
+    background-color: #F5EFEA;
+
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+}
+
+/* Logo */
+.logo-img{
+    width: 240px;
+    object-fit: contain;
+}
+
+/* Navegación */
+.nav{
+    width: 69%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Lista */
+.nav-list{
+    display: flex;
+    align-items: center;
+    gap: 75px;
+    list-style: none;
+}
+
+/* Links */
+.nav-list a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.nav-list a:hover{
+    color: #D6B06B;
+}
+
+/* ================= MENÚ ================= */
+#menu{
+    width: 100%;
+    padding: 55px 40px 60px;
+}
+
+/* Grid productos */
+.menu-lista{
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+/* ================= TARJETAS ================= */
+.producto{
+    background-color: #FFF8F3;
+
+    border-radius: 22px;
+
+    padding: 18px;
+
+    text-align: center;
+
+    transition: 0.3s ease;
+
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.08);
+}
+
+/* Hover */
+.producto:hover{
+    transform: translateY(-5px);
+}
+
+/* Imagen */
+.producto img{
+    width: 100%;
+    height: 260px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+
+    margin-bottom: 16px;
+}
+
+/* Información */
+.producto-info h3{
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+
+    color: #4B2C28;
+
+    margin-bottom: 8px;
+}
+
+/* Precio */
+.producto-info p{
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+
+    color: #C49B5D;
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    width: 100%;
+    height: 54px;
+
+    background-color: #532E2C;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 1024px){
+
+    .menu-lista{
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header{
+        flex-direction: column;
+        height: auto;
+    }
+}
+
+@media(max-width: 768px){
+
+    .logo-container{
+        width: 100%;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .nav{
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .nav-list{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .menu-lista{
+        grid-template-columns: 1fr;
+    }
+
+    #menu{
+        padding: 40px 20px;
+    }
+
+    .producto img{
+        height: 230px;
+    }
+
+    .footer{
+        text-align: center;
+        padding: 0 15px;
+        font-size: 13px;
+    }
+}
+
+@media(max-width: 480px){
+
+    .nav-list a{
+        font-size: 16px;
+    }
+
+    .producto-info h3{
+        font-size: 22px;
+    }
+
+    .producto-info p{
+        font-size: 18px;
+    }
+}

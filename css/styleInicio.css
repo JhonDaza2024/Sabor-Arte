@@ -1,0 +1,240 @@
+/* ================= RESET ================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body{
+    background-color: #F3E8DF;
+    font-family: 'Poppins', sans-serif;
+    color: #5B3935;
+}
+
+/* ================= HEADER ================= */
+.header{
+    width: 100%;
+    height: 108px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #532E2C;
+}
+
+/* Contenedor del logo */
+.logo-container{
+    width: 31%;
+    height: 100%;
+    background-color: #F5EFEA;
+
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+}
+
+/* Logo */
+.logo-img{
+    width: 240px;
+    object-fit: contain;
+}
+
+/* Navegación */
+.nav{
+    width: 69%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Lista */
+.nav-list{
+    display: flex;
+    align-items: center;
+    gap: 75px;
+    list-style: none;
+}
+
+/* Links */
+.nav-list a{
+    text-decoration: none;
+    color: white;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    transition: 0.3s ease;
+}
+
+/* Hover */
+.nav-list a:hover{
+    color: #D6B06B;
+}
+
+/* ================= SECCIÓN INICIO ================= */
+.inicio{
+    width: 100%;
+    min-height: calc(100vh - 168px);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+
+    padding: 60px 40px;
+}
+
+/* Imagen izquierda */
+.inicio-img{
+    width: 52%;
+}
+
+/* Imagen */
+.inicio-img img{
+    width: 100%;
+    border-radius: 28px;
+    display: block;
+}
+
+/* Texto derecha */
+.inicio-texto{
+    width: 42%;
+}
+
+/* Título */
+.inicio-texto h2{
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 22px;
+    color: #4B2C28;
+}
+
+/* Párrafo */
+.inicio-texto p{
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #5E403B;
+    text-align: justify;
+}
+
+/* Contenedor botones */
+.botones{
+    display: flex;
+    gap: 25px;
+    margin-top: 28px;
+}
+
+/* Botones */
+.botones button{
+    width: 175px;
+    height: 50px;
+
+    border: none;
+    border-radius: 40px;
+
+    background-color: #C9A15E;
+    color: white;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Hover botones */
+.botones button:hover{
+    background-color: #B68A4A;
+    transform: translateY(-2px);
+}
+
+/* ================= FOOTER ================= */
+.footer{
+    width: 100%;
+    height: 54px;
+
+    background-color: #532E2C;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 1100px){
+
+    .inicio{
+        flex-direction: column;
+    }
+
+    .inicio-img,
+    .inicio-texto{
+        width: 100%;
+    }
+
+    .inicio-texto{
+        text-align: center;
+    }
+
+    .inicio-texto p{
+        text-align: justify;
+    }
+
+    .botones{
+        justify-content: center;
+    }
+
+    .nav-list{
+        gap: 35px;
+    }
+}
+
+@media(max-width: 768px){
+
+    .header{
+        flex-direction: column;
+        height: auto;
+    }
+
+    .logo-container{
+        width: 100%;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .nav{
+        width: 100%;
+        padding: 20px 0;
+    }
+
+    .nav-list{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .inicio{
+        padding: 40px 20px;
+    }
+
+    .inicio-texto h2{
+        font-size: 32px;
+    }
+
+    .inicio-texto p{
+        font-size: 16px;
+    }
+
+    .footer{
+        text-align: center;
+        padding: 0 15px;
+        font-size: 14px;
+    }
+}
